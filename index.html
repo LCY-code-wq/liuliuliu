@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>情侣日常相册集</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 首页：相册集 -->
+    <div id="album-page" class="page active">
+        <h1 class="title">我们的甜蜜时光</h1>
+        
+        <!-- 相册展示区 -->
+        <div class="album-container">
+            <div class="photo-carousel">
+                <div class="carousel-wrapper">
+                    <div class="carousel-slide">
+                        <img src="https://via.placeholder.com/400x400?text=Photo+1" alt="照片1">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://via.placeholder.com/400x400?text=Photo+2" alt="照片2">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://via.placeholder.com/400x400?text=Photo+3" alt="照片3">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://via.placeholder.com/400x400?text=Photo+4" alt="照片4">
+                    </div>
+                </div>
+                <!-- 轮播控制按钮 -->
+                <button class="carousel-btn prev-btn">←</button>
+                <button class="carousel-btn next-btn">→</button>
+            </div>
+        </div>
+        
+        <!-- 功能按钮 -->
+        <div class="button-group">
+            <button id="camera-btn" class="btn camera-btn">📸 拍照</button>
+            <button id="add-photo-btn" class="btn add-photo-btn">📁 添加照片</button>
+        </div>
+        
+        <!-- 心形气泡漂浮按键 -->
+        <div id="timer-btn" class="heart-bubble">❤</div>
+    </div>
+    
+    <!-- 计时页面 -->
+    <div id="timer-page" class="page">
+        <h1 class="timer-title">我们在一起的时光</h1>
+        
+        <div class="timer-container">
+            <div id="days-count" class="days-count"></div>
+            <p class="start-date">从2025年2月14日开始</p>
+        </div>
+        
+        <button id="back-btn" class="btn back-btn">← 返回相册</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
